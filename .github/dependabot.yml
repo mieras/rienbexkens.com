@@ -1,0 +1,19 @@
+# Zie ~/Code/_standards/UPDATES.md. Security-updates negeren target-branch en gaan naar main (= hotfix).
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    target-branch: staging
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 5
+    ignore:
+      # @astrojs/check ondersteunt alleen TypeScript 5 en 6. Weghalen zodra 7 kan.
+      - dependency-name: typescript
+        versions: [">=7"]
+    groups:
+      astro:
+        patterns: ["astro", "@astrojs/*"]
+      minor-and-patch:
+        update-types: ["minor", "patch"]
