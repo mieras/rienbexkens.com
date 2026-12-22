@@ -19,6 +19,7 @@ Eerdere wijzigingen (vóór oktober 2026) staan alleen in de git-geschiedenis.
 
 ### Opgelost
 - `prefers-reduced-motion` schakelt vloeiend scrollen nu echt uit: de regel in `global.css` gebruikte `:global()`, wat in gewone CSS niet werkt.
+- `SectionAbout.astro`: ongeldige regel `color: var(--clr-white;);` weggehaald. Door die regel liet Astro 7 de hele stijl van het fotobijschrift vallen.
 
 ### Verwijderd
 - Ongebruikte pakketten: `gsap`, `mouse-follower`, `p5.grain`, `sass`, `postcss`, `postcss-sorting`, `prettier-plugin-svelte` en `prettier-plugin-tailwindcss`.
