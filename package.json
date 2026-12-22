@@ -23,7 +23,7 @@
     "postcss": "^8.4.33",
     "postcss-sorting": "^8.0.2",
     "prettier": "^3.1.0",
-    "prettier-plugin-astro": "^0.12.2",
+    "prettier-plugin-astro": "^1.1.2",
     "prettier-plugin-css-order": "^2.0.1",
     "sass": "^1.69.5"
   }
