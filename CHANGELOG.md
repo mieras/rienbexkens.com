@@ -15,5 +15,8 @@ Eerdere wijzigingen (vóór oktober 2026) staan alleen in de git-geschiedenis.
 - `netlify.toml`: buildcommando `npm ci && npm run build`, zodat Netlify precies de versies uit de lockfile gebruikt.
 
 ### Onderhoud
+- Repo verhuisd van `astrobuildclub` naar `mieras`: links en bedrijf bijgewerkt, naam in `package.json` gelijk aan het domein.
+- `README.md`: Astro-startertekst vervangen door projectdocumentatie.
+- Dependabot: `github-actions` weggehaald, de repo heeft geen workflows.
 - `.github/dependabot.yml`: wekelijkse updates naar `staging`, gegroepeerd (Astro, minor/patch).
 - `AGENTS.md`, `CLAUDE.md` en `CHANGELOG.md` toegevoegd; deploy-sectie in `README.md`.
