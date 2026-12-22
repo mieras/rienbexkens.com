@@ -36,7 +36,7 @@ consts.ts       Titel, omschrijving en namen
 src/
   components/   Hero, Marquee, About, Nav, Footer, ThemeToggle
   layouts/      BaseLayout
-  pages/        index (de enige pagina)
+  pages/        index (de enige pagina) en robots.txt
   styles/       reset en globale stijlen
 public/         Favicons, OG-image en foto's
 ```
@@ -54,10 +54,8 @@ Features gaan via een PR naar `staging`. Naar `main` alleen gebundelde releases 
 ## Bekende issues en afspraken
 
 - `npm audit` geeft 4 middelzware meldingen via `astro` → `svgo` → `css-select` → `css-what`. Er is nog geen oplossing binnen Astro 7 en `svgo` draait alleen tijdens de build, dus bezoekers lopen geen risico.
-- TypeScript staat op 6: `@astrojs/check` ondersteunt 7 nog niet.
+- TypeScript staat op 6: `@astrojs/check` ondersteunt 7 nog niet. Dependabot slaat 7 daarom over (`.github/dependabot.yml`).
 - Het grain-effect staat uit: `Grain.astro` wordt geïmporteerd in `BaseLayout.astro` maar niet geplaatst. Dat was op de live site al zo.
-- `robots.txt` en een sitemap ontbreken (zie `~/Code/_standards/SEO.md`).
-- `site` in `astro.config.mjs` is `rienbexkens.com`, terwijl de site op `www.rienbexkens.com` draait.
 
 ---
 

@@ -9,7 +9,11 @@ Eerdere wijzigingen (vóór oktober 2026) staan alleen in de git-geschiedenis.
 
 ## [Unreleased]
 
+### Toegevoegd
+- `robots.txt` (alles open, verwijst naar de sitemap) en een sitemap via `@astrojs/sitemap`.
+
 ### Gewijzigd
+- `site` is nu `https://www.rienbexkens.com`: canonical, Open Graph en JSON-LD verwijzen naar het adres waar de site echt draait.
 - Footer en HTML-comment: "website by mieras.xyz" met link naar https://mieras.xyz/, in plaats van allthis.digital.
 - Deploy-workflow volgens `_standards/DEPLOY.md`: features via PR naar `staging` (branch deploy op `staging--rienbexkens.netlify.app`), gebundelde releases naar `main`. Branch protection op `staging`.
 - `netlify.toml`: geen build bij commits met alleen documentatie.
@@ -27,6 +31,7 @@ Eerdere wijzigingen (vóór oktober 2026) staan alleen in de git-geschiedenis.
 - Ongebruikte componenten: `Cursor.astro`, `cursor.scss` en het lege `Carousel.astro`.
 
 ### Onderhoud
+- Dependabot slaat TypeScript 7 over, omdat `@astrojs/check` die versie nog niet ondersteunt.
 - `@astrojs/check` 0.9, TypeScript 6, `prettier-plugin-astro` 1.1 en `prettier-plugin-css-order` 2.2.
 - `astro.config.mjs`: `compressHTML: true`, zodat de spaties tussen inline elementen blijven zoals ze waren.
 - Repo verhuisd van `astrobuildclub` naar `mieras`: links en bedrijf bijgewerkt, naam in `package.json` gelijk aan het domein.

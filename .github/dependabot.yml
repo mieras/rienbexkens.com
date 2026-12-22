@@ -8,6 +8,10 @@ updates:
       interval: weekly
       day: monday
     open-pull-requests-limit: 5
+    ignore:
+      # @astrojs/check ondersteunt alleen TypeScript 5 en 6. Weghalen zodra 7 kan.
+      - dependency-name: typescript
+        versions: [">=7"]
     groups:
       astro:
         patterns: ["astro", "@astrojs/*"]
