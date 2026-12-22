@@ -5,7 +5,7 @@ Lees eerst `README.md` voor context en `CHANGELOG.md` voor recente wijzigingen.
 
 ## Project
 - Klant: Rien Bexkens · Bedrijf: MIERAS
-- Stack: Astro 4, geen CMS, statisch, Node 22 (zie `.nvmrc`)
+- Stack: Astro 7, geen CMS, statisch, Node 22 (zie `.nvmrc`)
 
 ## Werkwijze
 - Werk nooit direct op `main`. Branch vanaf `staging` → PR naar `staging` → deploy preview → merge. Naar `main` alleen gebundelde releases en hotfixes, volgens `~/Code/_standards/DEPLOY.md` (elke productiedeploy kost Netlify-credits).
@@ -27,3 +27,5 @@ Lees eerst `README.md` voor context en `CHANGELOG.md` voor recente wijzigingen.
 ## Projectspecifiek
 - De site is één statische pagina zonder CMS: teksten staan in `consts.ts` en de componenten.
 - Openstaande punten staan in `README.md` onder "Bekende issues en afspraken".
+- TypeScript blijft op 6 zolang `@astrojs/check` versie 7 niet ondersteunt (peer `^5 || ^6`): met 7 stopt `npm ci` met ERESOLVE.
+- `compressHTML: true` in `astro.config.mjs` laten staan: de standaard van Astro 7 haalt spaties tussen inline elementen weg.

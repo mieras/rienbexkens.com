@@ -15,8 +15,8 @@
 
 ## Stack
 
-- Astro 4.0.2 · Node 22 (`.nvmrc`) · statisch
-- Styling: CSS met custom properties en SCSS · Fonts: Adobe Fonts (Typekit)
+- Astro 7.5.3 · Node 22.23.4 of hoger (`.nvmrc`) · statisch
+- Styling: CSS met custom properties · Fonts: Adobe Fonts (Typekit)
 - Hosting: Netlify
 
 ## Lokaal starten
@@ -53,7 +53,9 @@ Features gaan via een PR naar `staging`. Naar `main` alleen gebundelde releases 
 
 ## Bekende issues en afspraken
 
-- Astro 4.0.2 is verouderd en `npm audit` geeft kritieke en hoge meldingen. Upgrade is een aparte klus.
+- `npm audit` geeft 4 middelzware meldingen via `astro` → `svgo` → `css-select` → `css-what`. Er is nog geen oplossing binnen Astro 7 en `svgo` draait alleen tijdens de build, dus bezoekers lopen geen risico.
+- TypeScript staat op 6: `@astrojs/check` ondersteunt 7 nog niet.
+- Het grain-effect staat uit: `Grain.astro` wordt geïmporteerd in `BaseLayout.astro` maar niet geplaatst. Dat was op de live site al zo.
 - `robots.txt` en een sitemap ontbreken (zie `~/Code/_standards/SEO.md`).
 - `site` in `astro.config.mjs` is `rienbexkens.com`, terwijl de site op `www.rienbexkens.com` draait.
 
