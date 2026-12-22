@@ -4,7 +4,7 @@ Instructies voor AI-agents (Claude Code, Cursor, Codex) en ontwikkelaars die aan
 Lees eerst `README.md` voor context en `CHANGELOG.md` voor recente wijzigingen.
 
 ## Project
-- Klant: Rien Bexkens · Bedrijf: All This · SLA: TODO
+- Klant: Rien Bexkens · Bedrijf: MIERAS
 - Stack: Astro 4, geen CMS, statisch, Node 22 (zie `.nvmrc`)
 
 ## Werkwijze
@@ -25,4 +25,5 @@ Lees eerst `README.md` voor context en `CHANGELOG.md` voor recente wijzigingen.
 - SEO en AI readiness (meta, JSON-LD, sitemap, robots, `llms.txt`) volgens `~/Code/_standards/SEO.md`.
 
 ## Projectspecifiek
-- `README.md` is grotendeels nog de Astro-starter: bij de volgende wijziging vervangen door `~/Code/_standards/README.template.md`.
+- De site is één statische pagina zonder CMS: teksten staan in `consts.ts` en de componenten.
+- Openstaande punten staan in `README.md` onder "Bekende issues en afspraken".

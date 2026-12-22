@@ -1,61 +1,47 @@
-# Astro Starter Kit: Basics
+# rienbexkens.com
 
-```sh
-npm create astro@latest -- --template basics
+> Website voor Rien Bexkens, a.k.a. Rini Tortellini: visitekaartje van één pagina voor een regisseur, schrijver en producent uit Rotterdam.
+
+| | |
+|---|---|
+| **Klant** | Rien Bexkens |
+| **Bedrijf** | MIERAS |
+| **Status** | Live |
+| **Live** | https://www.rienbexkens.com |
+| **Netlify** | team All This, site [`rienbexkens`](https://app.netlify.com/projects/rienbexkens) |
+| **CMS** | geen, content staat in de code |
+| **Repo** | [github.com/mieras/rienbexkens.com](https://github.com/mieras/rienbexkens.com) |
+| **Notion** | TODO |
+
+## Stack
+
+- Astro 4.0.2 · Node 22 (`.nvmrc`) · statisch
+- Styling: CSS met custom properties en SCSS · Fonts: Adobe Fonts (Typekit)
+- Hosting: Netlify
+
+## Lokaal starten
+
+```bash
+nvm use
+npm ci
+npm run dev            # http://localhost:4321
 ```
 
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/withastro/astro/tree/latest/examples/basics)
-[![Open with CodeSandbox](https://assets.codesandbox.io/github/button-edit-lime.svg)](https://codesandbox.io/p/sandbox/github/withastro/astro/tree/latest/examples/basics)
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/withastro/astro?devcontainer_path=.devcontainer/basics/devcontainer.json)
+Overige scripts: `npm run build` (incl. `astro check`), `npm run preview`. Er zijn geen environment-variabelen.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## Structuur
 
-![just-the-basics](https://github.com/withastro/astro/assets/2244813/a0a5533c-a856-4198-8470-2d67b1d7c554)
-
-## 🚀 Project Structure
-
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src/
-│   ├── components/
-│   │   └── Card.astro
-│   ├── layouts/
-│   │   └── Layout.astro
-│   └── pages/
-│       └── index.astro
-└── package.json
 ```
-
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
-
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
-
-Any static assets, like images, can be placed in the `public/` directory.
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+consts.ts       Titel, omschrijving en namen
+src/
+  components/   Hero, Marquee, About, Nav, Footer, ThemeToggle
+  layouts/      BaseLayout
+  pages/        index (de enige pagina)
+  styles/       reset en globale stijlen
+public/         Favicons, OG-image en foto's
+```
 
 ## Deploy
-
-### Branches
 
 | Branch | Deploy | URL |
 |---|---|---|
@@ -65,4 +51,12 @@ Feel free to check [our documentation](https://docs.astro.build) or jump into ou
 
 Features gaan via een PR naar `staging`. Naar `main` alleen gebundelde releases (PR `staging → main`) en hotfixes. Commits met alleen documentatie (`*.md`, `.github/`) starten geen build. Zie `~/Code/_standards/DEPLOY.md`.
 
-Netlify: team All This, site [`rienbexkens`](https://app.netlify.com/projects/rienbexkens).
+## Bekende issues en afspraken
+
+- Astro 4.0.2 is verouderd en `npm audit` geeft kritieke en hoge meldingen. Upgrade is een aparte klus.
+- `robots.txt` en een sitemap ontbreken (zie `~/Code/_standards/SEO.md`).
+- `site` in `astro.config.mjs` is `rienbexkens.com`, terwijl de site op `www.rienbexkens.com` draait.
+
+---
+
+Eigenaar: MIERAS · Wat er gedaan is: zie [`CHANGELOG.md`](CHANGELOG.md) · Werkafspraken voor ontwikkelaars en AI-agents: [`AGENTS.md`](AGENTS.md)

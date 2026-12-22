@@ -13,8 +13,3 @@ updates:
         patterns: ["astro", "@astrojs/*"]
       minor-and-patch:
         update-types: ["minor", "patch"]
-  - package-ecosystem: github-actions
-    directory: /
-    target-branch: staging
-    schedule:
-      interval: monthly
