@@ -9,6 +9,8 @@ Eerdere wijzigingen (vóór oktober 2026) staan alleen in de git-geschiedenis.
 
 ## [Unreleased]
 
+## [2026-12-22]
+
 ### Toegevoegd
 - `robots.txt` (alles open, verwijst naar de sitemap) en een sitemap via `@astrojs/sitemap`.
 
