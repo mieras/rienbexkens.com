@@ -10,21 +10,21 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/check": "^0.3.1",
+    "@astrojs/check": "^0.9.12",
     "astro": "^4.0.2",
-    "gsap": "^3.12.3",
-    "mouse-follower": "^1.1.2",
-    "p5.grain": "^0.6.1",
+    "gsap": "^3.15.1",
+    "mouse-follower": "^1.2.1",
+    "p5.grain": "^0.8.0",
     "prettier-plugin-svelte": "^3.1.2",
-    "prettier-plugin-tailwindcss": "^0.5.7",
+    "prettier-plugin-tailwindcss": "^0.8.1",
     "typescript": "^5.3.2"
   },
   "devDependencies": {
-    "postcss": "^8.4.33",
+    "postcss": "^8.5.35",
     "postcss-sorting": "^8.0.2",
     "prettier": "^3.1.0",
     "prettier-plugin-astro": "^0.12.2",
-    "prettier-plugin-css-order": "^2.0.1",
+    "prettier-plugin-css-order": "^2.2.0",
     "sass": "^1.69.5"
   }
 }
