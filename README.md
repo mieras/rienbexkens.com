@@ -54,7 +54,6 @@ Features gaan via een PR naar `staging`. Naar `main` alleen gebundelde releases 
 ## Bekende issues en afspraken
 
 - Astro 4.0.2 is verouderd en `npm audit` geeft kritieke en hoge meldingen. Upgrade is een aparte klus.
-- `assets/scripts/scripts.js` wordt geladen maar bestaat niet (404).
 - `robots.txt` en een sitemap ontbreken (zie `~/Code/_standards/SEO.md`).
 - `site` in `astro.config.mjs` is `rienbexkens.com`, terwijl de site op `www.rienbexkens.com` draait.
 
