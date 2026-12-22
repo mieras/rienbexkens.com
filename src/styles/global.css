@@ -169,7 +169,7 @@ pre.debug {
 }
 
 @media (prefers-reduced-motion: reduce) {
-	:global(html) {
+	html {
 		scroll-behavior: auto;
 	}
 }
